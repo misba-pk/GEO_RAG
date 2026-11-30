@@ -1,0 +1,9 @@
+# Step 1
+numpy
+shapely>=2.0
+pyproj
+scikit-learn
+sentence-transformers   # real embeddings; downloads all-MiniLM-L6-v2 on first run
+# pick ONE LLM client (optional for Step 1 - without a key the script prints the prompt)
+openai
+# anthropic

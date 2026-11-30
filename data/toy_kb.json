@@ -1,0 +1,12 @@
+[
+  {"id": "doc01", "type": "shelter",  "lat": 50.5445, "lon": 7.1130, "text": "Emergency shelter in a school sports hall in Bad Neuenahr-Ahrweiler. Capacity 200 people, has camp beds and drinking water."},
+  {"id": "doc02", "type": "hospital", "lat": 50.5420, "lon": 7.1190, "text": "Hospital in Bad Neuenahr-Ahrweiler. Ground floor and emergency department flooded; patients evacuated to upper floors."},
+  {"id": "doc03", "type": "bridge",   "lat": 50.5170, "lon": 6.9900, "text": "Road bridge over the Ahr at Altenahr destroyed by the flood wave. Not passable for vehicles."},
+  {"id": "doc04", "type": "shelter",  "lat": 50.5455, "lon": 7.2520, "text": "Evacuation centre in Sinzig community hall. Capacity 120 people, food and blankets available."},
+  {"id": "doc05", "type": "report",   "lat": 50.5340, "lon": 7.0470, "text": "Situation report Dernau: most of the village centre is flooded up to the first floor. Power and drinking water are out."},
+  {"id": "doc06", "type": "road",     "lat": 50.5190, "lon": 7.0170, "text": "Main valley road near Mayschoss closed because of debris and undermined road surface."},
+  {"id": "doc07", "type": "shelter",  "lat": 50.4480, "lon": 6.9050, "text": "Temporary shelter in the fire station in Schuld. Capacity 40 people, no drinking water at the moment."},
+  {"id": "doc08", "type": "protocol", "lat": 50.5450, "lon": 7.1150, "text": "Evacuation protocol: residents in the flood zone should move to the nearest shelter on higher ground and avoid crossing flooded bridges."},
+  {"id": "doc09", "type": "pharmacy", "lat": 50.5460, "lon": 7.1100, "text": "Pharmacy in Bad Neuenahr-Ahrweiler open with an emergency generator. Insulin and basic medicines available."},
+  {"id": "doc10", "type": "shelter",  "lat": 50.7374, "lon": 7.0982, "text": "Large reception centre in Bonn. Capacity 500 people, medical staff on site."}
+]
