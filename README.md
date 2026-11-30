@@ -26,9 +26,3 @@ question + location
    ├─► 3. multi-objective ranking  (Pareto front on [semantic, spatial], then weighted sum)
    └─► 4. grounded prompt with [doc_id] citations ─► LLM
 ```
-
-### Exercises before Step 2
-1. Compare `--alpha 0.9` with `--alpha 0.1`. Which documents move, and why?
-2. Run the medicine query with and without sentence-transformers. Explain the difference.
-3. Why do we convert to EPSG:25832 instead of measuring distance in degrees?
-4. Add a doc of your own, with a polygon instead of a point. What breaks?
