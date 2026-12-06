@@ -5,7 +5,6 @@ Each chunk = one section (e.g. "Verhalten während des Hochwassers") with a cont
    • Schalten Sie frühzeitig ... ab.
    • ..."
 
-Run:  python src/georag/chunk_guidance.py
 """
 import json
 import re
