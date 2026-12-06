@@ -65,6 +65,7 @@ class ParsedQuery:
     resolved_kind: str | None = None      # settlement | municipality
     relation: str = "near"
     radius_m: int = DEFAULT_RADIUS_M
+    radius_given: bool = False            # did the user name a distance ("within 2 km")?
     language: str = "de"
     warnings: list = field(default_factory=list)
 
@@ -89,8 +90,10 @@ def validate(question: str, raw: str) -> ParsedQuery:
     if form.get("language") in ("de", "en"):
         q.language = form["language"]
     radius = form.get("radius_m")
-    if isinstance(radius, (int, float)) and 50 <= radius <= 50_000:
-        q.radius_m = int(radius)
+    if radius is not None and not any(ch.isdigit() for ch in question):  # e.g. copied "2000" from the prompt
+        q.warnings.append(f"ignored radius {radius!r}: the question names no distance")
+    elif isinstance(radius, (int, float)) and 50 <= radius <= 50_000:
+        q.radius_m, q.radius_given = int(radius), True
     elif radius is not None:
         q.warnings.append(f"ignored implausible radius {radius!r}")
     ref = form.get("reference")

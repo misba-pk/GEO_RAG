@@ -39,7 +39,7 @@ def build_prompt(question, q, results, as_of, flood_aware=True):
     # Tell the LLM HOW the sources were found, otherwise it cannot know that "3.7 km" means "from Dernau"
     search = ""
     if q.resolved and q.question_type == "find_places":
-        area = "inside" if q.relation == "in" else f"within {q.radius_m / 1000:.0f} km of"
+        area = "inside" if q.relation == "in" else (f"within {q.radius_m / 1000:.0f} km of" if q.radius_given else "near")
         search = (f"- The sources are the best matches {area} {q.resolved}, best first. "
                   f"Distances are measured from {q.resolved}. The nearest one answers 'nearest' questions.\n")
     if q.question_type == "count":

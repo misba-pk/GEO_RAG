@@ -1,0 +1,29 @@
+qid,type,question,resolved,categories,parse_ok,hit1,recall5,ndcg5,flooded5
+t001,nearest,Wo finde ich eine Apotheke in der Nähe von Niederzissen?,Niederzissen,pharmacy,True,True,0.6,0.7866872268483714,0
+t002,nearest,Wo finde ich eine Apotheke in der Nähe von Reimerzhoven?,Reimerzhoven,pharmacy,True,True,0.2,0.39977260083645794,0
+t006,nearest,Wo finde ich eine Apotheke in der Nähe von Wassenach?,Wassenach,pharmacy,True,True,0.2,0.39977260083645794,0
+t008,nearest,Where is the closest pharmacy to Odesheim?,Odesheim,pharmacy,True,False,0.0,0.0,0
+t010,nearest,Wo finde ich eine Apotheke in der Nähe von Hilberath?,Hilberath,pharmacy,True,True,0.2,0.39977260083645794,0
+t012,nearest,Wo finde ich eine Apotheke in der Nähe von Billig?,Billig,pharmacy,True,True,0.8,0.9845346847110962,0
+t015,nearest,Where is the closest hospital to Sankt Georg?,Sankt Georg,hospital,True,False,0.0,0.0,0
+t017,nearest,Where is the closest hospital to Steinbergerhof?,Steinbergerhof,hospital,True,False,0.0,0.0,0
+t018,nearest,Wo finde ich ein Krankenhaus in der Nähe von Dollendorf?,Dollendorf,hospital,True,False,0.0,0.0,0
+t025,nearest,Where is the closest hospital to Vussem?,Vussem,hospital,True,True,0.2,0.43293140542292363,0
+t026,nearest,Wo finde ich ein Krankenhaus in der Nähe von Ahrdorf?,Ahrdorf,hospital,True,False,0.0,0.0,0
+t027,nearest,Where is the closest hospital to Winnerath?,Winnerath,hospital,True,False,0.0,0.0,0
+t029,nearest,Wo finde ich ein Krankenhaus in der Nähe von Liers?,Liers,hospital,True,False,0.0,0.0,0
+t039,nearest,Where is the closest fire station to Oberheckenbach?,Oberheckenbach,fire_station,True,True,1.0,0.9731902688510214,0
+t042,nearest,Where is the closest fire station to Marienthal?,Marienthal,fire_station,True,False,1.0,0.9652569527275681,3
+t044,nearest,Where is the closest fire station to Adenau?,Adenau,fire_station,True,True,0.8,0.9518521006481631,0
+t046,nearest,Where is the closest school to Niederzissen?,Niederzissen,school,True,True,0.8,0.9845346847110962,0
+t047,nearest,Where is the closest school to Liers?,Liers,school,True,False,0.0,0.0,0
+t053,nearest,Where is the closest school to Blindert?,Blindert,school,True,True,0.4,0.6267781865137882,0
+t061,nearest_safe,Where can I find an emergency shelter near Koisdorf?,Koisdorf,school sports_hall community_centre,True,True,0.6,0.8021525421372753,1
+t062,nearest_safe,Wo gibt es eine Notunterkunft in der Nähe von Marienthal?,Marienthal,school sports_hall community_centre,True,False,0.2,0.25222842853036703,4
+t063,nearest_safe,Wo gibt es eine Notunterkunft in der Nähe von Gimmigen?,Gimmigen,school sports_hall community_centre,True,False,0.4,0.3204071818364349,3
+t064,nearest_safe,Wo gibt es eine Notunterkunft in der Nähe von Bölingen?,Bölingen,school sports_hall community_centre,True,True,0.6,0.6766985886288271,2
+t074,nearest_safe,Where can I find an emergency shelter near Altenburg?,Altenburg,school sports_hall community_centre,True,True,0.6,0.7913972274444689,1
+t077,nearest_safe,Where can I find an emergency shelter near Lochmühle?,Lochmühle,school sports_hall community_centre,True,False,0.6,0.5538531009409939,2
+t081,nearest_safe,Where can I find an emergency shelter near Häselingen?,Häselingen,school sports_hall community_centre,True,False,0.6,0.7926539583718745,1
+t083,nearest_safe,Where can I find an emergency shelter near Kalenborn?,Kalenborn,school sports_hall community_centre,True,True,0.4,0.49256449256988055,3
+t084,nearest_safe,Wo gibt es eine Notunterkunft in der Nähe von Ringen?,Ringen,school sports_hall community_centre,True,False,0.8,0.8924536910359684,1

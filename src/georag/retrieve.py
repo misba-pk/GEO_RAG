@@ -28,6 +28,18 @@ SPATIAL = {
 }
 
 
+NEAREST_N = 10  # no distance in the question: the 10 nearest are always candidates (10, not 5: flooded ones may be removed later)
+
+
+def spatial_filter(q):
+    """'near' with no distance given: within the default radius OR among the nearest, however far.
+    Otherwise 'the nearest hospital' could never be found when it is 13 km away."""
+    if q.relation == "near" and not q.radius_given:
+        return (f"({SPATIAL['near']} OR kb.id IN (SELECT k.id FROM kb k WHERE k.doc_type = 'place' "
+                f"AND k.category = ANY(%(cats)s) ORDER BY k.geom <-> ref.geom LIMIT {NEAREST_N}))")
+    return SPATIAL[q.relation]
+
+
 def ref_join(q):
     """SQL to fetch the reference geometry, or nothing if the question names no place."""
     return ("CROSS JOIN (SELECT geom FROM ref_places WHERE name = %(ref)s AND kind = %(kind)s LIMIT 1) ref"
@@ -37,7 +49,7 @@ def ref_join(q):
 def find_places(q, conn, qvec, as_of, flood_aware):
     where = "kb.doc_type = 'place' AND kb.category = ANY(%(cats)s)"
     if q.resolved:
-        where += " AND " + SPATIAL[q.relation]
+        where += " AND " + spatial_filter(q)
     rows = conn.execute(f"""
         SELECT kb.id, kb.text, {"ST_Distance(kb.geom, ref.geom)" if q.resolved else "NULL"},
                1 - (kb.embedding <=> %(v)s), kb.flood_status, kb.dist_to_flood_m, kb.damage
