@@ -1,0 +1,16 @@
+# Start:  docker compose up -d      Stop:  docker compose down
+services:
+  db:
+    build: ./docker
+    container_name: georag-db
+    environment:
+      POSTGRES_DB: georag
+      POSTGRES_USER: georag
+      POSTGRES_PASSWORD: georag   
+    ports:
+      - "5433:5432"
+    volumes:
+      - georag-data:/var/lib/postgresql/data   
+
+volumes:
+  georag-data:

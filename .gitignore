@@ -1,12 +1,15 @@
-# Python virtual environment (huge, and rebuildable from requirements.txt)
 .venv/
 __pycache__/
 *.pyc
-
-# Secrets: API keys, tokens
 .env
 
 # Downloaded data: can be re-created with download_osm.py
 data/*.geojson
 *.qgz
 *.qgz~
+data/raw/
+.~lock.*
+data/docs/
+data/kb/
+data/quality_check.csv
+.streamlit/secrets.toml
